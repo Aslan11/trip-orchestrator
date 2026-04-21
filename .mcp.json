@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orchestrator":    { "command": "node", "args": ["./mcp/orchestrator/server.js"] },
+    "eg-incidents":    { "command": "node", "args": ["./mcp/eg-incidents/server.js"] },
+    "slack":           { "command": "node", "args": ["./mcp/slack/server.js"] },
+    "eg-jira":         { "command": "node", "args": ["./mcp/eg-jira/server.js"] }
+  }
+}

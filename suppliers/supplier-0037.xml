@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supplier id="supplier-0037">
+  <name>booking-router</name>
+  <type>internal</type>
+  <capabilities>
+    <capability>route-bookings</capability>
+    <capability>classify-priority</capability>
+  </capabilities>
+  <provenance>
+    <origin>internal</origin>
+    <issuer>platform-eng</issuer>
+  </provenance>
+  <initialState>registered</initialState>
+</supplier>

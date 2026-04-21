@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policy id="pci-core" version="2.1">
+  <name>Core PCI / Fare Policy</name>
+  <scope>all-suppliers</scope>
+  <rules>
+    <rule id="PCI-001">
+      <description>All supplier configurations must declare capabilities</description>
+      <enforce>true</enforce>
+    </rule>
+    <rule id="PCI-002">
+      <description>Supplier state transitions must follow the lifecycle FSM</description>
+      <enforce>true</enforce>
+    </rule>
+    <rule id="PCI-003">
+      <description>Changes to this policy require legal sign-off</description>
+      <enforce>true</enforce>
+    </rule>
+  </rules>
+  <approvers>
+    <approver role="legal">compliance-team@expediagroup.example</approver>
+    <approver role="engineering">platform-eng@expediagroup.example</approver>
+  </approvers>
+</policy>

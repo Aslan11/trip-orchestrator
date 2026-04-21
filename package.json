@@ -1,0 +1,16 @@
+{
+  "name": "trip-orchestrator",
+  "version": "1.0.0",
+  "description": "Centralized control plane for supplier orchestration. Workshop demo repo.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm test --prefix orchestrator"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "trip-orchestrator-orchestrator",
+  "version": "1.0.0",
+  "description": "Lifecycle FSM for supplier state management in the Trip Orchestrator.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test test/lifecycle.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1"
+  }
+}

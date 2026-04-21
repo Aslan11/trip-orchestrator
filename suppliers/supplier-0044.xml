@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supplier id="supplier-0044">
+  <name>lodgeco-inventory</name>
+  <type>third-party</type>
+  <capabilities>
+    <capability>sync-inventory</capability>
+    <capability>filter-availability</capability>
+  </capabilities>
+  <provenance>
+    <origin>vendor</origin>
+    <!-- missing <issuer> — PLAT-2847 made this required for third-party suppliers -->
+  </provenance>
+  <initialState>registered</initialState>
+</supplier>

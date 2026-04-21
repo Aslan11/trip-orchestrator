@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supplier id="supplier-0001">
+  <name>rate-validator</name>
+  <type>internal</type>
+  <capabilities>
+    <capability>validate-rates</capability>
+    <capability>check-compliance</capability>
+  </capabilities>
+  <provenance>
+    <origin>internal</origin>
+    <issuer>platform-eng</issuer>
+  </provenance>
+  <initialState>registered</initialState>
+</supplier>

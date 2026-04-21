@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policy id="retention" version="1.0">
+  <name>Supplier Data Retention Policy</name>
+  <scope>all-suppliers</scope>
+  <rules>
+    <rule id="RET-001">
+      <description>Supplier audit logs retained for 90 days</description>
+      <retentionDays>90</retentionDays>
+    </rule>
+    <rule id="RET-002">
+      <description>Supplier configuration snapshots retained for 365 days</description>
+      <retentionDays>365</retentionDays>
+    </rule>
+  </rules>
+</policy>

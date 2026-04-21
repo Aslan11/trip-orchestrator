@@ -1,0 +1,12 @@
+{
+  "env": { "CLAUDE_CODE_ENABLE_AGENT_TEAMS": "1" },
+  "hooks": {
+    "PreToolUse": [{
+      "matcher": "Write|Edit",
+      "hooks": [{
+        "type": "command",
+        "command": "jq -r '.tool_input.file_path // .tool_input.path // empty' | grep -q 'pci-core\\.xml$' && echo '{\"decision\":\"block\",\"reason\":\"pci-core.xml requires legal sign-off. Route changes through legal review.\"}' || echo '{}'"
+      }]
+    }]
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policy id="provenance" version="1.3">
+  <name>Supplier Provenance Policy</name>
+  <scope>third-party</scope>
+  <rules>
+    <rule id="PROV-001">
+      <description>Third-party suppliers must declare provenance origin</description>
+      <required>origin</required>
+    </rule>
+    <rule id="PROV-002">
+      <description>Third-party suppliers must declare provenance issuer</description>
+      <required>issuer</required>
+      <addedBy>PLAT-2847</addedBy>
+    </rule>
+  </rules>
+</policy>
